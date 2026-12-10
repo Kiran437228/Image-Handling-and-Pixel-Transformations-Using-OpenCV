@@ -44,7 +44,7 @@ import matplotlib.pyplot as plt
 
 Read the image using OpenCV
 ```
-img = cv2.imread('VIN.jpeg', cv2.IMREAD_COLOR)
+img = cv2.imread('Qno. 1.jpg', cv2.IMREAD_COLOR)
 ```
 Convert BGR (OpenCV's default) to RGB (Matplotlib's expected color order)#
 ```
@@ -59,7 +59,7 @@ plt.show()
 ```
 Load the image
 ```
-image = cv2.imread('VIN.jpeg')
+image = cv2.imread('Qno. 1.jpg')
 ```
 Convert BGR (OpenCV's default) to RGB (Matplotlib's expected color order)
 ```
@@ -77,7 +77,7 @@ plt.show()
 ```
 Load the image
 ```
-image = cv2.imread('VIN.jepg')
+image = cv2.imread('Qno. 1.jpg')
 ```
 Convert BGR (OpenCV's default) to RGB (Matplotlib's expected color order)
 ```
@@ -92,7 +92,7 @@ plt.show()
 ```
 Load the image
 ```
-image = cv2.imread('VIN.jpeg')
+image = cv2.imread('Qno. 1.jpg')
 ```
 Convert BGR (OpenCV's default) to RGB (Matplotlib's expected color order)
 ```
@@ -111,7 +111,7 @@ plt.show()
 
 Load the image
 ```
-image = cv2.imread('VIN.jpeg')
+image = cv2.imread('Qno. 1.jpg')
 ```
 Convert BGR (OpenCV's default) to RGB (Matplotlib's expected color order)
 ```
@@ -127,7 +127,7 @@ plt.show()
 ```
 Load the image
 ```
-image = cv2.imread('VIN.jpeg') 
+image = cv2.imread('Qno. 1.jpg') 
 image_rgb = cv2.cvtColor(image, cv2.COLOR_BGR2RGB)
 ```
 
